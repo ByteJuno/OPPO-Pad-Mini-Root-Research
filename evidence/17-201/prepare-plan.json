@@ -1,0 +1,558 @@
+{
+  "schema": "OPD2515-17.0.1.201-exact-v1",
+  "package_sha256": "e12e53b7960e87685fbb19a9c30024208d376c958d9ad05b415cdf5c98323d50",
+  "target_report_sha256": "85c0342e9e46402242d003bff4e37d8cfd68f2ec597be04061f66a9e825c0acd",
+  "source_build": "OPD2515_17.0.0.103(CN01)",
+  "target_build": "OPD2515_17.0.1.201(CN01)",
+  "source_slot": "a",
+  "target_slot": "b",
+  "experimental_new_xbl_old_abl_runtime_verified": false,
+  "apply_scope": [
+    "init_boot_b",
+    "abl_b",
+    "persist EFI files (ABL_201.efi, ABL_normal.efi) and BOOTENTRIES"
+  ],
+  "never_performs": [
+    "OTA install",
+    "slot switch",
+    "reboot",
+    "wipe",
+    "unlock/lock",
+    "ARB mutation"
+  ],
+  "rollback_scope": "Only this transaction's init_boot_b/abl_b/EFI changes; not OTA/firmware/data downgrade",
+  "source_partitions": {
+    "init_boot": {
+      "bytes": 8388608,
+      "sha256": "ddd0e19a562a33040f99282e23db848b4371d66b88581952843be33bfd516fc3",
+      "path": "/dev/block/by-name/init_boot_a",
+      "device": "/dev/block/sde30"
+    },
+    "dtbo": {
+      "bytes": 25165824,
+      "sha256": "6a7914b1eaa818dedeeb7da3b982a8e61794b2f1943101a63ebae06b2b7378e4",
+      "path": "/dev/block/by-name/dtbo_a",
+      "device": "/dev/block/sde16"
+    },
+    "xbl_config": {
+      "bytes": 471040,
+      "sha256": "a2b10c0f515de7af9129e256bc9a96757709ba210799a39ab3201f5525523d52",
+      "path": "/dev/block/by-name/xbl_config_a",
+      "device": "/dev/block/sdb2"
+    },
+    "xbl": {
+      "bytes": 3670016,
+      "sha256": "fb169b1fadf2fadf8881bc5428e81d4d5f3f5be19e608124aa96e0f55f1ba987",
+      "path": "/dev/block/by-name/xbl_a",
+      "device": "/dev/block/sdb1"
+    },
+    "boot": {
+      "bytes": 100663296,
+      "sha256": "2faacb0b20e07a4ce73cbbf9f7680aab17f0f7ea9519cb471fe0232eb3f9a388",
+      "path": "/dev/block/by-name/boot_a",
+      "device": "/dev/block/sde12"
+    },
+    "vbmeta": {
+      "bytes": 65536,
+      "sha256": "a0cdf6ab23dd3c535417d8ad9671a28f91fd6bb108459ece1e9e303984fb5e85",
+      "path": "/dev/block/by-name/vbmeta_a",
+      "device": "/dev/block/sde15"
+    },
+    "abl": {
+      "bytes": 1048576,
+      "sha256": "0210487cbc59bdcdb03bb2ee61d9d80fffad8f2ccf35bc7d28d7d9569ad59802",
+      "path": "/dev/block/by-name/abl_a",
+      "device": "/dev/block/sde8"
+    },
+    "vendor_boot": {
+      "bytes": 100663296,
+      "sha256": "018f540f077db97ad9563e830719a53732bd31aafacea5ed784c5c78a15d6034",
+      "path": "/dev/block/by-name/vendor_boot_a",
+      "device": "/dev/block/sde23"
+    }
+  },
+  "source_firmware": {
+    "aop": {
+      "prefix_bytes": 356352,
+      "sha256": "825e9765dfba2ae53fe4b99645495da8dd8b5b8eb1665e12bd9343b611006128",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "aop_config": {
+      "prefix_bytes": 28672,
+      "sha256": "ba2c63fe0acd742480a979202d68f661b76c76a2d084f2a410687678a1ccdb62",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "bluetooth": {
+      "prefix_bytes": 10485760,
+      "sha256": "0744683bef6378ea737957f534859d4ceeb2cf4fe9a0a4c86e34f7b80a26cd46",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "cpucp": {
+      "prefix_bytes": 446464,
+      "sha256": "70531068dfbaed9bd098363061e64c3b8ed8589396e578277b535db87476c842",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "cpucp_dtb": {
+      "prefix_bytes": 16384,
+      "sha256": "db90a506470790f56a388e8aea496666d2db76bd68c750ba1bebe72ada15e458",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "dcp": {
+      "prefix_bytes": 8388608,
+      "sha256": "119a69fdbdee0351fd8f75bbf6c2f633b9684c08cd235da2eee57a2752e1ba0a",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "devcfg": {
+      "prefix_bytes": 57344,
+      "sha256": "643d59c4f6dec6c1f55e41bcb9ea63e1e8029b624c19cc1cddd92e6acc556f57",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "dsp": {
+      "prefix_bytes": 77594624,
+      "sha256": "8dcba5d8c68cb152113ab43c166ca2bddb52b229b91a2fbd53b997fea03cbf7b",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "engineering_cdt": {
+      "prefix_bytes": 1048576,
+      "sha256": "6c5c7cf69c734c4dd98672b141e5697609225b13975a868e1367793c397f77d1",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "featenabler": {
+      "prefix_bytes": 106496,
+      "sha256": "da9a112500831986636f3e952697441f8be1bf14928e49107c1dc947d3e89166",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "hyp": {
+      "prefix_bytes": 1642496,
+      "sha256": "1336692cdafef62ba1928fcc5a7d994a4c2eff7470df4e2aad3e4eb731c4b1c0",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "hyp_ac_config": {
+      "prefix_bytes": 77824,
+      "sha256": "2710f20f2c6a56ed0b7574ce93b593d921c5784052304fbeb5324f86e97c32db",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "imagefv": {
+      "prefix_bytes": 114688,
+      "sha256": "8038f9e6cf389b7ffc9552c28c7536114a23a129319e44a9550b250fd612ab86",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "keymaster": {
+      "prefix_bytes": 3354624,
+      "sha256": "4ae025ade919db212a1290884d9365e4c0bfb78b9ef1d8dce9279f8bdfac45f7",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "modem": {
+      "prefix_bytes": 367001600,
+      "sha256": "232f862a758aa028f526f6972265ef2fb43647e34634c487bd551e6208165679",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "multiimgoem": {
+      "prefix_bytes": 12288,
+      "sha256": "28033de768e15e1e7570c2879f3dcd946a53e2bc222e04cd53203306f702a2f1",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "multiimgqti": {
+      "prefix_bytes": 12288,
+      "sha256": "48a0898336819e52423995c57c11f3402c01413a73bd0ace22998aee1f73eb36",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": true
+    },
+    "oplus_sec": {
+      "prefix_bytes": 1040384,
+      "sha256": "44a936335c49c5cb985f796c501bbe9e42788db30ac7a6269eca648eff3fe4d2",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": true
+    },
+    "pdp": {
+      "prefix_bytes": 356352,
+      "sha256": "2befd1ab332801750f2642ca1a677e2b50b8d95f7bb591b6ed6e0a31786e2393",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "pdp_cdb": {
+      "prefix_bytes": 16384,
+      "sha256": "714895507b77188c0d4c4c1f4d939e83df05cb4674559a796399d40bd338ef7d",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "pvmfw": {
+      "prefix_bytes": 901120,
+      "sha256": "55aa1236a8dddda2fbeb3dab6cbccab9c79efc9920a03484c2fab936294828d2",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "qupfw": {
+      "prefix_bytes": 65536,
+      "sha256": "52aaa160d709de8eca492a76bc70f17451f8930d96c08779fde561a4267d54fa",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "secretkeeper": {
+      "prefix_bytes": 1056768,
+      "sha256": "81a96cc649e5b158c5d8a8d09684716c15475fb322cb09122eb6900372100aec",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "shrm": {
+      "prefix_bytes": 184320,
+      "sha256": "80cb41afe44ff2ed44c97b50c6abf1c9f5fe8302dd03b1c764dd4735edcf7c0a",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "soccp": {
+      "prefix_bytes": 8388608,
+      "sha256": "22acea496ffe90880dd70a9a33fdd399ffa55cc98dbb44b3731d0b9772151128",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "soccp_dcd": {
+      "prefix_bytes": 20480,
+      "sha256": "3c6ef50c1c0e54665139ed391e8442cefd809aaa4907057c1b8939d6f03162e0",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "soccp_debug": {
+      "prefix_bytes": 73728,
+      "sha256": "8d19ceb0f4a8070e03de4a1ba9395f791f0c05d5df0812d45f4e4264e7673f93",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "splash": {
+      "prefix_bytes": 3178496,
+      "sha256": "0c246ef19c620ccd7cdc38f683824c081e0bf8016d09add00c91f14082e68922",
+      "matches_103_payload": false,
+      "target201_payload_same_as_103": true
+    },
+    "spuservice": {
+      "prefix_bytes": 94208,
+      "sha256": "f6bbf24e6ba7a3abde6462d885400d2b65d0bde66e74706f71cd2f3076bb3fe9",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": true
+    },
+    "tme_config": {
+      "prefix_bytes": 45056,
+      "sha256": "96d1e0c5819a8e03202a9a8d797d6d8ace531f39e582d0bc6884550800027228",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "tme_fw": {
+      "prefix_bytes": 204800,
+      "sha256": "c8be16cda4f65e6af241c221f20401d942da36a2cd4abddac5ca314d0cfc141f",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "tme_seq_patch": {
+      "prefix_bytes": 8192,
+      "sha256": "35d85544a793890932c877a5da14c63a6a539223c9929e00055318fe03063b9b",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": true
+    },
+    "tz": {
+      "prefix_bytes": 4149248,
+      "sha256": "f2c4db8c9f060d925d1208e52dac4738efb8c21098467ab1f6d4612695b949cf",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "tz_ac_config": {
+      "prefix_bytes": 61440,
+      "sha256": "88152a6c87423ae48222efb467defe514174dd0d33188b8394c296cf008ef9d5",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "tz_qti_config": {
+      "prefix_bytes": 122880,
+      "sha256": "297dd39f3cbeb01809ff9d49f9341b9007e18b5d59c6902651eec6d7afc79b79",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "uefi": {
+      "prefix_bytes": 2793472,
+      "sha256": "a8f69bb231e94ccb0b5c5f13da32b97f186cda69dd0ecd3f2ca71a2c1acc8c93",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "uefisecapp": {
+      "prefix_bytes": 208896,
+      "sha256": "db6a89fe6c50ed8bb9d3aabc2ea5b000b782c4d84439a4f0a75f5d5cb7e3ca89",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "xbl": {
+      "prefix_bytes": 1163264,
+      "sha256": "f7bdf82e9fe617ab7ec30cfd042c8b242b6700bee404c4899b0ff5a666fa997b",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "xbl_ac_config": {
+      "prefix_bytes": 45056,
+      "sha256": "eb4b14438ebef91405ff8420b5bde5fe5b0672c29cb47652927197721514230c",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "xbl_config": {
+      "prefix_bytes": 389120,
+      "sha256": "e3676564849ad9e63ba7d5f406e7fc02b7c600be4bde4e1857e06975a3e85680",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    },
+    "xbl_ramdump": {
+      "prefix_bytes": 884736,
+      "sha256": "106f61e778c84ad86a49b021d821f146736f43dba647cbadf2bca06909e572bc",
+      "matches_103_payload": true,
+      "target201_payload_same_as_103": false
+    }
+  },
+  "target_topology": {
+    "init_boot": {
+      "bytes": 8388608,
+      "sha256": "ca81b0067110ca3cff09b19c9ca15eed46172d4b5adfc5c8db25d79ddb34666f",
+      "path": "/dev/block/by-name/init_boot_b",
+      "device": "/dev/block/sde73"
+    },
+    "abl": {
+      "bytes": 1048576,
+      "sha256": "0210487cbc59bdcdb03bb2ee61d9d80fffad8f2ccf35bc7d28d7d9569ad59802",
+      "path": "/dev/block/by-name/abl_b",
+      "device": "/dev/block/sde52"
+    }
+  },
+  "target_images": {
+    "boot": {
+      "bytes": 100663296,
+      "sha256": "7390c446196c308ef7953ce4c8662fcf4d95b229d341a12a7aa31133aead84f2"
+    },
+    "init_boot": {
+      "bytes": 8388608,
+      "sha256": "c38986d25159da7516b8ffac9cd2789f515bcf98a954364681f84244cdcdd047"
+    },
+    "vendor_boot": {
+      "bytes": 100663296,
+      "sha256": "23122c4291eadde50e1fbcb7ddaadd5fcf5c802b3ccd653f33169baadb0014d4"
+    },
+    "dtbo": {
+      "bytes": 25165824,
+      "sha256": "cd54d5dec164812774b8eb35dbea0df5fdfd4f41e55029c8cb6627d7be701e00"
+    },
+    "vbmeta": {
+      "bytes": 12288,
+      "sha256": "c4eaf351d798ca6966778130529b549313190cc20ea442053d1081d67556930b"
+    },
+    "xbl": {
+      "bytes": 1163264,
+      "sha256": "0bfcf2f0bb8c2794811f413a798b42f6c305b8640870488951744f063bd763e4"
+    },
+    "xbl_config": {
+      "bytes": 389120,
+      "sha256": "ccc002ad3a20ea3a79cc97d50f659136a566ef255e7e0d220cc8dba8de3e2e60"
+    },
+    "engineering_cdt": {
+      "bytes": 1048576,
+      "sha256": "5bc86bb743ed404cc630e506e9ae579d6f701a5130ba45913c79da6338cc08ee"
+    },
+    "uefi": {
+      "bytes": 2793472,
+      "sha256": "08265e1ff17566ebb3ef6a738c1fdef8ac991fa8737d5fd9e0043d0e2e3d7a24"
+    },
+    "aop": {
+      "bytes": 356352,
+      "sha256": "1428e1fd844ba40fe49e5709186b87b7eef790f71a8b2390c46f45a13dbda60c"
+    },
+    "aop_config": {
+      "bytes": 28672,
+      "sha256": "28746281682c240bd52fa5c9268cd0603b27023f0c5c3dcd842e080c72882fd4"
+    },
+    "tz": {
+      "bytes": 4149248,
+      "sha256": "134d8f14ad423b868961416024a0dc4e5b09395e1e017ca9a9f513af28050f29"
+    },
+    "hyp": {
+      "bytes": 1642496,
+      "sha256": "7b9dbe25393a3349b5ab313f1438a9bdab696d926cab6b732c9f4a9d4b27fbd7"
+    },
+    "modem": {
+      "bytes": 367001600,
+      "sha256": "75d40995ae321b159517dbc5cbf109dbc23012b18e2b236187831dfe48348b2e"
+    },
+    "bluetooth": {
+      "bytes": 10485760,
+      "sha256": "4643da20314f29860b4957ee79ba7540d4e3b64103ff78037372af945f7419de"
+    },
+    "abl": {
+      "bytes": 278528,
+      "sha256": "b6197878df7276947556fc31737861f869d239f1144f801c57caa89e681f9891"
+    },
+    "dsp": {
+      "bytes": 77594624,
+      "sha256": "9814fbf0d6571fd0c20410d1a02da421d6f2d6fcee3d73d8daf0baceffee3ab4"
+    },
+    "keymaster": {
+      "bytes": 3354624,
+      "sha256": "adf7d0a3ae9d009361ce38b46963d09371c1ad154818e11fa883c2bc5baf0e2c"
+    },
+    "spuservice": {
+      "bytes": 94208,
+      "sha256": "f6bbf24e6ba7a3abde6462d885400d2b65d0bde66e74706f71cd2f3076bb3fe9"
+    },
+    "devcfg": {
+      "bytes": 57344,
+      "sha256": "4db72829d8b16e6494869d3d65fe07f2d317465242a35ef4809a2732039e7c00"
+    },
+    "qupfw": {
+      "bytes": 65536,
+      "sha256": "09809b17a7ac413ceaa58dc1819a77c4df0a86007aceb1b05378385cd1f42ac7"
+    },
+    "uefisecapp": {
+      "bytes": 208896,
+      "sha256": "44724dfb02b7e5b53c859bb47c267ec816b78dfb8136654ca788cd8c1db59eb1"
+    },
+    "imagefv": {
+      "bytes": 114688,
+      "sha256": "47d7db3e8ad1bdaaba0a3b1ff06b631aaaa8d8d9d8db07b8861d18209f34c03c"
+    },
+    "shrm": {
+      "bytes": 184320,
+      "sha256": "347321a16d7c81e4595e7557e0511e1fcf4e916eb07ebb66639a286a16be467a"
+    },
+    "cpucp": {
+      "bytes": 446464,
+      "sha256": "47f0496278a3590356127d65e6f0e21dd6d9e99ffa23ac19e1f59b980ce7c9bc"
+    },
+    "featenabler": {
+      "bytes": 106496,
+      "sha256": "2fc1a029f02afcdacb09a71ac98b239d714c65c94f731ce44c5f853d450ade30"
+    },
+    "oplus_sec": {
+      "bytes": 1040384,
+      "sha256": "44a936335c49c5cb985f796c501bbe9e42788db30ac7a6269eca648eff3fe4d2"
+    },
+    "splash": {
+      "bytes": 3178496,
+      "sha256": "a6bf77a7056342b912ce7e6333097e896c9cf92677df1ec1976749760f43905d"
+    },
+    "xbl_ramdump": {
+      "bytes": 884736,
+      "sha256": "fd3875ece1283903e180083af87f9320ca21659de3e93e6881ad8d4afaf0bc27"
+    },
+    "cpucp_dtb": {
+      "bytes": 16384,
+      "sha256": "ceecd8db4b396f7b351e0d22c49edae44e8b9cfd29db7f6f356f00a8aca04234"
+    },
+    "soccp_debug": {
+      "bytes": 73728,
+      "sha256": "328c955081e0f19d7ddcdf4353d6fd89d4c19965cf6f2074d224d332f13b60d1"
+    },
+    "soccp_dcd": {
+      "bytes": 20480,
+      "sha256": "5e04dfd19355eb3565aeb246b4e6944e8336e5c1095c555f540764b6127d77a7"
+    },
+    "pdp": {
+      "bytes": 356352,
+      "sha256": "889bd69424be78ab58cffa693bf4a7cf5991550512c73af0ab1b3ee923f017eb"
+    },
+    "pdp_cdb": {
+      "bytes": 16384,
+      "sha256": "4d5e73bf9527457c4bfda11b66b3961b2fda7744f1af99bb95211e442040a46e"
+    },
+    "tme_seq_patch": {
+      "bytes": 8192,
+      "sha256": "35d85544a793890932c877a5da14c63a6a539223c9929e00055318fe03063b9b"
+    },
+    "hyp_ac_config": {
+      "bytes": 77824,
+      "sha256": "44d9451463cf6ac614f00cdd3f2207a9f3388716199d84ab86dfb8816863f683"
+    },
+    "multiimgoem": {
+      "bytes": 12288,
+      "sha256": "3ffc9d70bb73e60c0fac98d9d708cd14728ba32d56961e12b1bf792263957c15"
+    },
+    "tme_fw": {
+      "bytes": 204800,
+      "sha256": "f0ded4cf4472948d3bc213ca6a5a401c02b9cd96594ab81dd6433d44757110ff"
+    },
+    "soccp": {
+      "bytes": 8388608,
+      "sha256": "dc59106d2a3e5361aff8a65279689ca284acd126262d22a002271ae955a24bf3"
+    },
+    "multiimgqti": {
+      "bytes": 12288,
+      "sha256": "48a0898336819e52423995c57c11f3402c01413a73bd0ace22998aee1f73eb36"
+    },
+    "tme_config": {
+      "bytes": 45056,
+      "sha256": "6e2be173dcb230cb8823560be7538bf8fe140ea1a02481ffc2db1d571c51c7f7"
+    },
+    "xbl_ac_config": {
+      "bytes": 45056,
+      "sha256": "e4e37df837ea9754a00dfe43316218dd8cf2ccc92c46a629f82ed8387a9c6718"
+    },
+    "secretkeeper": {
+      "bytes": 1056768,
+      "sha256": "0df789b849344ebcb49f4b4f1195b164b1d9c311efcf7d54869291e4e84f787a"
+    },
+    "tz_ac_config": {
+      "bytes": 61440,
+      "sha256": "4f61fa044c064d19dc1c62fe4522b5dfda079e2e2e225e08542e044d33adf88b"
+    },
+    "tz_qti_config": {
+      "bytes": 122880,
+      "sha256": "da45a0cd11373039f17eecb899cfd380483e1f06df5777fdab2dec79db48fde5"
+    },
+    "dcp": {
+      "bytes": 8388608,
+      "sha256": "65abda5dc002faba212d70370c97cc391d3ea16a12ea2ede6b6e35e60388e532"
+    },
+    "pvmfw": {
+      "bytes": 901120,
+      "sha256": "55542c6b0a1551e359622e688a13b55fc25695f03502e390c09865fccb95342e"
+    }
+  },
+  "assets": {
+    "patched": {
+      "path": "root-work/201-ksu-candidate/init_boot-201-ksu-3.3.1.img",
+      "bytes": 8388608,
+      "sha256": "952bf701d6a4cb5337cfc527155a52abbcacfba7b4ea3ca829f40e110567c032"
+    },
+    "normal": {
+      "path": "root-work/201-preparation-20261127/candidates-offline/ABL_normal-201.efi",
+      "bytes": 782336,
+      "sha256": "7d3b6813f9897ee79be9479a9c737f6a3bd9c069cd344a8320a64505388bb175"
+    },
+    "old_abl": {
+      "path": "root-work/coolapk-original/oppo_pad_mini_root_file/abl_a.img",
+      "bytes": 1048576,
+      "sha256": "0210487cbc59bdcdb03bb2ee61d9d80fffad8f2ccf35bc7d28d7d9569ad59802"
+    },
+    "source_normal": {
+      "path": "root-work/ColorOS17-17.0.0.103-analysis/candidates-offline/ABL_normal-17.efi",
+      "bytes": 782336,
+      "sha256": "2efe7efced64c4caaea203277245e16ff0523e800a82ff87cc44642f8b3f4170"
+    },
+    "source_entries": {
+      "path": "root-work/201-preparation-20261127/live-baseline-103-a/efi-readonly-backup/BOOTENTRIES",
+      "bytes": 126,
+      "sha256": "e6723993a947e43e87c3f10ee2c067561c43a4be2e8eca24b6199828abd853c3"
+    },
+    "entries": {
+      "path": "evidence/17-201/BOOTENTRIES-201.txt",
+      "bytes": 147,
+      "sha256": "104d4a022828d44e17d5c21bf6d943ac49408c760ae079baa3e885e175f10616"
+    }
+  }
+}

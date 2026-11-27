@@ -1,0 +1,987 @@
+{
+  "file": "OPD2515_17.0.1.201(CN01).zip",
+  "bytes": 9256157456,
+  "safety_decision": "NOT_AUTHORIZED_TO_FLASH_OR_REBOOT",
+  "signature_verified": false,
+  "note": "Partition declarations alone do not prove compatibility or authenticity.",
+  "container": "zip",
+  "ota_metadata": {
+    "android_version": "17",
+    "build_type": "user",
+    "display_os_version": "17.0.1",
+    "forbid_ota_local_update": "false",
+    "google_patch": "20261101",
+    "oplus_disable_postinstall": "no",
+    "oplus_hex_nv_id": "97",
+    "oplus_project_numbers": "25928",
+    "os_version": "V17.0.0",
+    "ota-id": "OPD2515_11.C.09_1090_202611052354",
+    "ota-property-files": "payload_metadata.bin:61:328837,payload.bin:61:9256151267,payload_properties.txt:9256151380:430,care_map.pb:9256151851:504,metadata:9256153445:1179,metadata.pb:9256152417:969       ",
+    "ota-required-cache": "0",
+    "ota-streaming-property-files": "payload.bin:61:9256151267,payload_properties.txt:9256151380:430,care_map.pb:9256151851:504,metadata:9256153445:1179,metadata.pb:9256152417:969       ",
+    "ota-type": "AB",
+    "ota_root_or_debug": "false",
+    "ota_version": "OPD2515_11.C.09_1090_202611052354",
+    "patch_type": "1",
+    "post-build": "OPPO/OPD2515/OP6548L1:17/CP2A.260605.016/B.4b867c0-24b4d15-24d62bb:user/release-keys",
+    "post-build-incremental": "B.4b867c0-24b4d15-24d62bb",
+    "post-sdk-level": "37",
+    "post-security-patch-level": "2026-11-01",
+    "post-timestamp": "1793807566",
+    "pre-device": "OP6548L1",
+    "product_name": "OPD2515",
+    "reserve-image-size": "0",
+    "security_patch": "2026-11-01",
+    "security_patch_vendor": "2026-11-01",
+    "version_name": "OPD2515_17.0.1.201(CN01)",
+    "version_name_show": "OPD2515_17.0.1.201(CN01)",
+    "wipe": "0"
+  },
+  "block_size": 4096,
+  "minor_version": 9,
+  "full_or_delta": "self_contained",
+  "requires_source_partition_data": false,
+  "partitions": [
+    {
+      "name": "system",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 1063563264,
+        "sha256": "96ffefafb2c8e68433e6b39bd140ef60c50cd019df20f25e1e1bd68e19087fbe"
+      },
+      "operations": {
+        "8": 503,
+        "0": 3,
+        "6": 1,
+        "1": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "system_ext",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 957083648,
+        "sha256": "57c3205bf2ae0ef6a4a9edc7b68fe644af68968e41403096d7a4c59013b22052"
+      },
+      "operations": {
+        "8": 446,
+        "0": 9,
+        "6": 1,
+        "1": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "product",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 168751104,
+        "sha256": "03b4cf5eb9f1b63b362ae0e2983b68c1f71010de498ea2c9775569bb7bd83717"
+      },
+      "operations": {
+        "8": 79,
+        "0": 2
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "vbmeta_system",
+      "category": "boot_chain",
+      "old": null,
+      "new": {
+        "bytes": 4096,
+        "sha256": "2dadd84623585d1d8c6333a157fa1be2f7c2ede145f4aee27e4fe53cca139ab1"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "boot",
+      "category": "boot_chain",
+      "old": null,
+      "new": {
+        "bytes": 100663296,
+        "sha256": "7390c446196c308ef7953ce4c8662fcf4d95b229d341a12a7aa31133aead84f2"
+      },
+      "operations": {
+        "8": 21,
+        "6": 26,
+        "1": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "init_boot",
+      "category": "boot_chain",
+      "old": null,
+      "new": {
+        "bytes": 8388608,
+        "sha256": "c38986d25159da7516b8ffac9cd2789f515bcf98a954364681f84244cdcdd047"
+      },
+      "operations": {
+        "8": 2,
+        "6": 1,
+        "1": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "vendor_boot",
+      "category": "boot_chain",
+      "old": null,
+      "new": {
+        "bytes": 100663296,
+        "sha256": "23122c4291eadde50e1fbcb7ddaadd5fcf5c802b3ccd653f33169baadb0014d4"
+      },
+      "operations": {
+        "8": 14,
+        "6": 33,
+        "1": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "recovery",
+      "category": "boot_chain",
+      "old": null,
+      "new": {
+        "bytes": 104857600,
+        "sha256": "f7b22c40bb71930789408c9f9f0c0410f9b6a4508bbb3f2743c46a51d90ee8ec"
+      },
+      "operations": {
+        "8": 20,
+        "6": 29,
+        "1": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "vendor",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 464662528,
+        "sha256": "b286076624551e96d02150ee0cfc5fccc34af638eb1446d4ae3a1eedaebf8f8e"
+      },
+      "operations": {
+        "8": 221,
+        "1": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "vendor_dlkm",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 154533888,
+        "sha256": "f025f455907577e4dccec8e2bdf8d0d94fab9038bd22db898c02eaa7187b1b7a"
+      },
+      "operations": {
+        "8": 74
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "system_dlkm",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 14503936,
+        "sha256": "43c4fb6cc21c0dbe54c5924258cbaf01dfda02da735b7ee5d2810f7dafb409f2"
+      },
+      "operations": {
+        "8": 6,
+        "0": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "odm",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 1965752320,
+        "sha256": "5eb0740f6c0e4097d7a974b15057e10d6fac56bb74c5dc2a0d0e2847ed6aff3a"
+      },
+      "operations": {
+        "8": 884,
+        "1": 39,
+        "0": 13,
+        "6": 2
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "dtbo",
+      "category": "boot_chain",
+      "old": null,
+      "new": {
+        "bytes": 25165824,
+        "sha256": "cd54d5dec164812774b8eb35dbea0df5fdfd4f41e55029c8cb6627d7be701e00"
+      },
+      "operations": {
+        "8": 6,
+        "6": 5,
+        "1": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "vbmeta",
+      "category": "boot_chain",
+      "old": null,
+      "new": {
+        "bytes": 12288,
+        "sha256": "c4eaf351d798ca6966778130529b549313190cc20ea442053d1081d67556930b"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "vbmeta_vendor",
+      "category": "boot_chain",
+      "old": null,
+      "new": {
+        "bytes": 4096,
+        "sha256": "321a18b78271920193bb794c418ccd36aa7fcb6a7f8b4d1dcda76acdaca799af"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "xbl",
+      "category": "boot_chain",
+      "old": null,
+      "new": {
+        "bytes": 1163264,
+        "sha256": "0bfcf2f0bb8c2794811f413a798b42f6c305b8640870488951744f063bd763e4"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "xbl_config",
+      "category": "boot_chain",
+      "old": null,
+      "new": {
+        "bytes": 389120,
+        "sha256": "ccc002ad3a20ea3a79cc97d50f659136a566ef255e7e0d220cc8dba8de3e2e60"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "engineering_cdt",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 1048576,
+        "sha256": "5bc86bb743ed404cc630e506e9ae579d6f701a5130ba45913c79da6338cc08ee"
+      },
+      "operations": {
+        "1": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "uefi",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 2793472,
+        "sha256": "08265e1ff17566ebb3ef6a738c1fdef8ac991fa8737d5fd9e0043d0e2e3d7a24"
+      },
+      "operations": {
+        "8": 2
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "aop",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 356352,
+        "sha256": "1428e1fd844ba40fe49e5709186b87b7eef790f71a8b2390c46f45a13dbda60c"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "aop_config",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 28672,
+        "sha256": "28746281682c240bd52fa5c9268cd0603b27023f0c5c3dcd842e080c72882fd4"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "tz",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 4149248,
+        "sha256": "134d8f14ad423b868961416024a0dc4e5b09395e1e017ca9a9f513af28050f29"
+      },
+      "operations": {
+        "8": 2
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "hyp",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 1642496,
+        "sha256": "7b9dbe25393a3349b5ab313f1438a9bdab696d926cab6b732c9f4a9d4b27fbd7"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "modem",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 367001600,
+        "sha256": "75d40995ae321b159517dbc5cbf109dbc23012b18e2b236187831dfe48348b2e"
+      },
+      "operations": {
+        "8": 53,
+        "1": 3,
+        "6": 119
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "bluetooth",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 10485760,
+        "sha256": "4643da20314f29860b4957ee79ba7540d4e3b64103ff78037372af945f7419de"
+      },
+      "operations": {
+        "8": 1,
+        "6": 4
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "abl",
+      "category": "boot_chain",
+      "old": null,
+      "new": {
+        "bytes": 278528,
+        "sha256": "b6197878df7276947556fc31737861f869d239f1144f801c57caa89e681f9891"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "dsp",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 77594624,
+        "sha256": "9814fbf0d6571fd0c20410d1a02da421d6f2d6fcee3d73d8daf0baceffee3ab4"
+      },
+      "operations": {
+        "8": 31,
+        "6": 4,
+        "1": 1,
+        "0": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "keymaster",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 3354624,
+        "sha256": "adf7d0a3ae9d009361ce38b46963d09371c1ad154818e11fa883c2bc5baf0e2c"
+      },
+      "operations": {
+        "8": 2
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "spuservice",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 94208,
+        "sha256": "f6bbf24e6ba7a3abde6462d885400d2b65d0bde66e74706f71cd2f3076bb3fe9"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "devcfg",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 57344,
+        "sha256": "4db72829d8b16e6494869d3d65fe07f2d317465242a35ef4809a2732039e7c00"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "qupfw",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 65536,
+        "sha256": "09809b17a7ac413ceaa58dc1819a77c4df0a86007aceb1b05378385cd1f42ac7"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "uefisecapp",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 208896,
+        "sha256": "44724dfb02b7e5b53c859bb47c267ec816b78dfb8136654ca788cd8c1db59eb1"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "imagefv",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 114688,
+        "sha256": "47d7db3e8ad1bdaaba0a3b1ff06b631aaaa8d8d9d8db07b8861d18209f34c03c"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "shrm",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 184320,
+        "sha256": "347321a16d7c81e4595e7557e0511e1fcf4e916eb07ebb66639a286a16be467a"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "cpucp",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 446464,
+        "sha256": "47f0496278a3590356127d65e6f0e21dd6d9e99ffa23ac19e1f59b980ce7c9bc"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "featenabler",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 106496,
+        "sha256": "2fc1a029f02afcdacb09a71ac98b239d714c65c94f731ce44c5f853d450ade30"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "oplus_sec",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 1040384,
+        "sha256": "44a936335c49c5cb985f796c501bbe9e42788db30ac7a6269eca648eff3fe4d2"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "splash",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 3178496,
+        "sha256": "a6bf77a7056342b912ce7e6333097e896c9cf92677df1ec1976749760f43905d"
+      },
+      "operations": {
+        "8": 2
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "xbl_ramdump",
+      "category": "boot_chain",
+      "old": null,
+      "new": {
+        "bytes": 884736,
+        "sha256": "fd3875ece1283903e180083af87f9320ca21659de3e93e6881ad8d4afaf0bc27"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "cpucp_dtb",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 16384,
+        "sha256": "ceecd8db4b396f7b351e0d22c49edae44e8b9cfd29db7f6f356f00a8aca04234"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "soccp_debug",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 73728,
+        "sha256": "328c955081e0f19d7ddcdf4353d6fd89d4c19965cf6f2074d224d332f13b60d1"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "soccp_dcd",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 20480,
+        "sha256": "5e04dfd19355eb3565aeb246b4e6944e8336e5c1095c555f540764b6127d77a7"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "pdp",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 356352,
+        "sha256": "889bd69424be78ab58cffa693bf4a7cf5991550512c73af0ab1b3ee923f017eb"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "pdp_cdb",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 16384,
+        "sha256": "4d5e73bf9527457c4bfda11b66b3961b2fda7744f1af99bb95211e442040a46e"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "my_product",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 2683600896,
+        "sha256": "db1326dcb25cc22467be5e7b68b442868ba6886c07bebd52ddff688822693181"
+      },
+      "operations": {
+        "8": 700,
+        "0": 576,
+        "6": 3,
+        "1": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "my_engineering",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 335872,
+        "sha256": "9ff811aafa645ec0e6599f263746f87320752e1e092f4c77f45565434ca48138"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "my_stock",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 3916038144,
+        "sha256": "db14518fc5d31de2db96f0c8041dc501a0f55628cc86f0a3dd8f405489d645c3"
+      },
+      "operations": {
+        "8": 1691,
+        "0": 170,
+        "1": 2,
+        "6": 5
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "my_heytap",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 335872,
+        "sha256": "083e1ebbbdb9866bd562a7f3b44e439d91c340231f32bc2f13e1308ff8e4ef2d"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "my_carrier",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 335872,
+        "sha256": "6056ac560ab350f0022ef66a85b904707f0409c0c42cd7e55f075f65891c3916"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "my_region",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 7237632,
+        "sha256": "9b03d501f03e03b5aa4ed387c28f2847ff317466c94177a6ef11e32c6264ec36"
+      },
+      "operations": {
+        "8": 4
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "my_bigball",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 335872,
+        "sha256": "d5fc02100b528046eaf468f6b605a560f909be8a7c14a44a2c6301ad7413869f"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "my_manifest",
+      "category": "system",
+      "old": null,
+      "new": {
+        "bytes": 724992,
+        "sha256": "81fe0eb6cba6fa45bdcc9bab667193a586991c89e758796774afef18196e2fbb"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "tme_seq_patch",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 8192,
+        "sha256": "35d85544a793890932c877a5da14c63a6a539223c9929e00055318fe03063b9b"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "hyp_ac_config",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 77824,
+        "sha256": "44d9451463cf6ac614f00cdd3f2207a9f3388716199d84ab86dfb8816863f683"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "multiimgoem",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 12288,
+        "sha256": "3ffc9d70bb73e60c0fac98d9d708cd14728ba32d56961e12b1bf792263957c15"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "tme_fw",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 204800,
+        "sha256": "f0ded4cf4472948d3bc213ca6a5a401c02b9cd96594ab81dd6433d44757110ff"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "soccp",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 8388608,
+        "sha256": "dc59106d2a3e5361aff8a65279689ca284acd126262d22a002271ae955a24bf3"
+      },
+      "operations": {
+        "8": 2,
+        "6": 2
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "multiimgqti",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 12288,
+        "sha256": "48a0898336819e52423995c57c11f3402c01413a73bd0ace22998aee1f73eb36"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "tme_config",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 45056,
+        "sha256": "6e2be173dcb230cb8823560be7538bf8fe140ea1a02481ffc2db1d571c51c7f7"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "xbl_ac_config",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 45056,
+        "sha256": "e4e37df837ea9754a00dfe43316218dd8cf2ccc92c46a629f82ed8387a9c6718"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "secretkeeper",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 1056768,
+        "sha256": "0df789b849344ebcb49f4b4f1195b164b1d9c311efcf7d54869291e4e84f787a"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "tz_ac_config",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 61440,
+        "sha256": "4f61fa044c064d19dc1c62fe4522b5dfda079e2e2e225e08542e044d33adf88b"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "tz_qti_config",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 122880,
+        "sha256": "da45a0cd11373039f17eecb899cfd380483e1f06df5777fdab2dec79db48fde5"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "dcp",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 8388608,
+        "sha256": "65abda5dc002faba212d70370c97cc391d3ea16a12ea2ede6b6e35e60388e532"
+      },
+      "operations": {
+        "8": 1,
+        "6": 3
+      },
+      "uses_source_data": false
+    },
+    {
+      "name": "pvmfw",
+      "category": "firmware_or_other",
+      "old": null,
+      "new": {
+        "bytes": 901120,
+        "sha256": "55542c6b0a1551e359622e688a13b55fc25695f03502e390c09865fccb95342e"
+      },
+      "operations": {
+        "8": 1
+      },
+      "uses_source_data": false
+    }
+  ],
+  "boot_chain_declared": [
+    "vbmeta_system",
+    "boot",
+    "init_boot",
+    "vendor_boot",
+    "recovery",
+    "dtbo",
+    "vbmeta",
+    "vbmeta_vendor",
+    "xbl",
+    "xbl_config",
+    "abl",
+    "xbl_ramdump"
+  ],
+  "other_firmware_declared": [
+    "engineering_cdt",
+    "uefi",
+    "aop",
+    "aop_config",
+    "tz",
+    "hyp",
+    "modem",
+    "bluetooth",
+    "dsp",
+    "keymaster",
+    "spuservice",
+    "devcfg",
+    "qupfw",
+    "uefisecapp",
+    "imagefv",
+    "shrm",
+    "cpucp",
+    "featenabler",
+    "oplus_sec",
+    "splash",
+    "cpucp_dtb",
+    "soccp_debug",
+    "soccp_dcd",
+    "pdp",
+    "pdp_cdb",
+    "tme_seq_patch",
+    "hyp_ac_config",
+    "multiimgoem",
+    "tme_fw",
+    "soccp",
+    "multiimgqti",
+    "tme_config",
+    "xbl_ac_config",
+    "secretkeeper",
+    "tz_ac_config",
+    "tz_qti_config",
+    "dcp",
+    "pvmfw"
+  ],
+  "payload_major_version": 2,
+  "manifest_bytes": 328290,
+  "manifest_sha256": "6c07cba597e86f443a78014b3ec837d8341610ca0c2c5f4b8229553f35781746",
+  "metadata_signature_bytes": 523,
+  "payload_found": true,
+  "classification": "BOOT_OR_FIRMWARE_UPDATE"
+}

@@ -7,6 +7,8 @@
 - `17-103/first-boot.json`、`second-boot.json`、`modules-enabled-boot.json`：103 首次启动、再次普通重启、恢复原 5 个模块后的重启检查。
 - `17-103/completed.json`：汇总及用户确认的数据可用情况；不是逐个应用数据一致性检测。
 - `17-103/prepare-plan.json`：执行前的版本/槽位/哈希计划，路径已改为仓库相对路径。其 runtime_verified=false 是准备时状态；完成结果以之后的开机记录为准。
+- `17-201/first-boot.json`、`modules-enabled-boot.json`：2026-11-27 从 103/a 升级至 201/b 的首次启动、以及快照合并完成并恢复全部 9 个模块后的二次普通重启验收。
+- `17-201/completed.json`、`prepare-plan.json`、`payload-report.json`、`full-firmware-arb-kernel-report.json`、`patch-normal-log.txt`、`BOOTENTRIES-201.txt`：201 升级汇总、脱敏执行计划、payload 清单、全量 25 项 MBNv7 固件 ARB 与内核配置对比报告、Normal EFI 修补日志和菜单文件。
 
 `materials-manifest.json` 的摘要在此次整理时从实际二进制重新计算。原始 bugreport、persist、完整设备备份、keybox、私钥及应用配置没有发布。
 

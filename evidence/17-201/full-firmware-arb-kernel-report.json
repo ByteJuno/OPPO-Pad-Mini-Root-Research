@@ -1,0 +1,553 @@
+{
+  "generated_at": "2026-11-27T16:46:03.955917+08:00",
+  "source_version": "OPD2515_17.0.0.103(CN01)",
+  "target_version": "OPD2515_17.0.1.201(CN01)",
+  "payload_metadata": {
+    "103": {
+      "bytes": 327802,
+      "sha256": "4ce691fd09e4a62fb1f3104997da7f2d5f417f4f571326466f95486edfbb217d",
+      "manifest_bytes": 327255,
+      "sig_bytes": 523
+    },
+    "201": {
+      "bytes": 328837,
+      "sha256": "a247e74fd28a79e47c749caad2ee90c9c859f1275d4c0aae89386fedc6dc8880",
+      "manifest_bytes": 328290,
+      "sig_bytes": 523
+    }
+  },
+  "kernel": {
+    "103_release": "6.12.69-android16-6-g242e1a07f878-ab15865446-4k",
+    "201_release": "6.12.69-android16-6-g5fd39602326e-ab16372235-4k",
+    "kmi": "6.12-android16-6",
+    "ikconfig_removed_in_201": [],
+    "ikconfig_added_in_201": [
+      "CONFIG_ARM64_ERRATUM_4118414=y"
+    ]
+  },
+  "vbmeta": {
+    "vbmeta": {
+      "103": {
+        "bytes": 12288,
+        "sha256": "26f56b4ed8c62c3844ced5a96b45b114749e4495c0a3d2940b440604f7ebdb48",
+        "rollback_index": 0,
+        "flags": 0,
+        "rollback_index_location": 0,
+        "release_string": "avbtool 1.3.0"
+      },
+      "201": {
+        "bytes": 12288,
+        "sha256": "c4eaf351d798ca6966778130529b549313190cc20ea442053d1081d67556930b",
+        "rollback_index": 0,
+        "flags": 0,
+        "rollback_index_location": 0,
+        "release_string": "avbtool 1.3.0"
+      }
+    },
+    "vbmeta_system": {
+      "103": {
+        "bytes": 4096,
+        "sha256": "8d9b0a8953fb28411a68fa3510b3111a2c21ba733f2141c96f8f68c8e0f1b748",
+        "rollback_index": 1788220800,
+        "flags": 0,
+        "rollback_index_location": 0,
+        "release_string": "avbtool 1.3.0"
+      },
+      "201": {
+        "bytes": 4096,
+        "sha256": "2dadd84623585d1d8c6333a157fa1be2f7c2ede145f4aee27e4fe53cca139ab1",
+        "rollback_index": 1793491200,
+        "flags": 0,
+        "rollback_index_location": 0,
+        "release_string": "avbtool 1.3.0"
+      }
+    },
+    "vbmeta_vendor": {
+      "103": {
+        "bytes": 4096,
+        "sha256": "8f337dd887a7a8b503365de83bf01a39f48341203044ffa108eee25cae5ad0d6",
+        "rollback_index": 1788220800,
+        "flags": 0,
+        "rollback_index_location": 0,
+        "release_string": "avbtool 1.3.0"
+      },
+      "201": {
+        "bytes": 4096,
+        "sha256": "321a18b78271920193bb794c418ccd36aa7fcb6a7f8b4d1dcda76acdaca799af",
+        "rollback_index": 1793491200,
+        "flags": 0,
+        "rollback_index_location": 0,
+        "release_string": "avbtool 1.3.0"
+      }
+    }
+  },
+  "mbnv7_firmware_count": 25,
+  "mbnv7_all_arb_zero": true,
+  "hardware_fuses_read": false,
+  "mbnv7_firmware": {
+    "abl": {
+      "software_id": 28,
+      "103_bytes": 278528,
+      "201_bytes": 278528,
+      "103_sha256": "a62e30bf3ca6c4d0ffdb35e46d8003b3dcd5964946a7a01474ef18c262060d1a",
+      "201_sha256": "b6197878df7276947556fc31737861f869d239f1144f801c57caa89e681f9891",
+      "changed": true,
+      "authorities": [
+        "OEM"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": null,
+      "qti_anti_rollback_201": null,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "aop": {
+      "software_id": 33,
+      "103_bytes": 356352,
+      "201_bytes": 356352,
+      "103_sha256": "825e9765dfba2ae53fe4b99645495da8dd8b5b8eb1665e12bd9343b611006128",
+      "201_sha256": "1428e1fd844ba40fe49e5709186b87b7eef790f71a8b2390c46f45a13dbda60c",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "aop_config": {
+      "software_id": 61,
+      "103_bytes": 28672,
+      "201_bytes": 28672,
+      "103_sha256": "ba2c63fe0acd742480a979202d68f661b76c76a2d084f2a410687678a1ccdb62",
+      "201_sha256": "28746281682c240bd52fa5c9268cd0603b27023f0c5c3dcd842e080c72882fd4",
+      "changed": true,
+      "authorities": [
+        "OEM"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": null,
+      "qti_anti_rollback_201": null,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "cpucp": {
+      "software_id": 49,
+      "103_bytes": 446464,
+      "201_bytes": 446464,
+      "103_sha256": "70531068dfbaed9bd098363061e64c3b8ed8589396e578277b535db87476c842",
+      "201_sha256": "47f0496278a3590356127d65e6f0e21dd6d9e99ffa23ac19e1f59b980ce7c9bc",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "devcfg": {
+      "software_id": 5,
+      "103_bytes": 57344,
+      "201_bytes": 57344,
+      "103_sha256": "643d59c4f6dec6c1f55e41bcb9ea63e1e8029b624c19cc1cddd92e6acc556f57",
+      "201_sha256": "4db72829d8b16e6494869d3d65fe07f2d317465242a35ef4809a2732039e7c00",
+      "changed": true,
+      "authorities": [
+        "OEM"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": null,
+      "qti_anti_rollback_201": null,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "featenabler": {
+      "software_id": 12,
+      "103_bytes": 106496,
+      "201_bytes": 106496,
+      "103_sha256": "da9a112500831986636f3e952697441f8be1bf14928e49107c1dc947d3e89166",
+      "201_sha256": "2fc1a029f02afcdacb09a71ac98b239d714c65c94f731ce44c5f853d450ade30",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "hyp": {
+      "software_id": 21,
+      "103_bytes": 1642496,
+      "201_bytes": 1642496,
+      "103_sha256": "1336692cdafef62ba1928fcc5a7d994a4c2eff7470df4e2aad3e4eb731c4b1c0",
+      "201_sha256": "7b9dbe25393a3349b5ab313f1438a9bdab696d926cab6b732c9f4a9d4b27fbd7",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "hyp_ac_config": {
+      "software_id": 151,
+      "103_bytes": 77824,
+      "201_bytes": 77824,
+      "103_sha256": "2710f20f2c6a56ed0b7574ce93b593d921c5784052304fbeb5324f86e97c32db",
+      "201_sha256": "44d9451463cf6ac614f00cdd3f2207a9f3388716199d84ab86dfb8816863f683",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "imagefv": {
+      "software_id": 39,
+      "103_bytes": 114688,
+      "201_bytes": 114688,
+      "103_sha256": "8038f9e6cf389b7ffc9552c28c7536114a23a129319e44a9550b250fd612ab86",
+      "201_sha256": "47d7db3e8ad1bdaaba0a3b1ff06b631aaaa8d8d9d8db07b8861d18209f34c03c",
+      "changed": true,
+      "authorities": [
+        "OEM"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": null,
+      "qti_anti_rollback_201": null,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "keymaster": {
+      "software_id": 12,
+      "103_bytes": 3354624,
+      "201_bytes": 3354624,
+      "103_sha256": "4ae025ade919db212a1290884d9365e4c0bfb78b9ef1d8dce9279f8bdfac45f7",
+      "201_sha256": "adf7d0a3ae9d009361ce38b46963d09371c1ad154818e11fa883c2bc5baf0e2c",
+      "changed": true,
+      "authorities": [
+        "OEM"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": null,
+      "qti_anti_rollback_201": null,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "multiimgoem": {
+      "software_id": 34,
+      "103_bytes": 12288,
+      "201_bytes": 12288,
+      "103_sha256": "28033de768e15e1e7570c2879f3dcd946a53e2bc222e04cd53203306f702a2f1",
+      "201_sha256": "3ffc9d70bb73e60c0fac98d9d708cd14728ba32d56961e12b1bf792263957c15",
+      "changed": true,
+      "authorities": [
+        "OEM"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": null,
+      "qti_anti_rollback_201": null,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "qupfw": {
+      "software_id": 36,
+      "103_bytes": 65536,
+      "201_bytes": 65536,
+      "103_sha256": "52aaa160d709de8eca492a76bc70f17451f8930d96c08779fde561a4267d54fa",
+      "201_sha256": "09809b17a7ac413ceaa58dc1819a77c4df0a86007aceb1b05378385cd1f42ac7",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "secretkeeper": {
+      "software_id": 12,
+      "103_bytes": 1056768,
+      "201_bytes": 1056768,
+      "103_sha256": "81a96cc649e5b158c5d8a8d09684716c15475fb322cb09122eb6900372100aec",
+      "201_sha256": "0df789b849344ebcb49f4b4f1195b164b1d9c311efcf7d54869291e4e84f787a",
+      "changed": true,
+      "authorities": [
+        "OEM"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": null,
+      "qti_anti_rollback_201": null,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "shrm": {
+      "software_id": 32,
+      "103_bytes": 184320,
+      "201_bytes": 184320,
+      "103_sha256": "80cb41afe44ff2ed44c97b50c6abf1c9f5fe8302dd03b1c764dd4735edcf7c0a",
+      "201_sha256": "347321a16d7c81e4595e7557e0511e1fcf4e916eb07ebb66639a286a16be467a",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "tme_config": {
+      "software_id": 148,
+      "103_bytes": 45056,
+      "201_bytes": 45056,
+      "103_sha256": "96d1e0c5819a8e03202a9a8d797d6d8ace531f39e582d0bc6884550800027228",
+      "201_sha256": "6e2be173dcb230cb8823560be7538bf8fe140ea1a02481ffc2db1d571c51c7f7",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "tme_fw": {
+      "software_id": 53,
+      "103_bytes": 204800,
+      "201_bytes": 204800,
+      "103_sha256": "c8be16cda4f65e6af241c221f20401d942da36a2cd4abddac5ca314d0cfc141f",
+      "201_sha256": "f0ded4cf4472948d3bc213ca6a5a401c02b9cd96594ab81dd6433d44757110ff",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "tz": {
+      "software_id": 7,
+      "103_bytes": 4149248,
+      "201_bytes": 4149248,
+      "103_sha256": "f2c4db8c9f060d925d1208e52dac4738efb8c21098467ab1f6d4612695b949cf",
+      "201_sha256": "134d8f14ad423b868961416024a0dc4e5b09395e1e017ca9a9f513af28050f29",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "tz_ac_config": {
+      "software_id": 150,
+      "103_bytes": 61440,
+      "201_bytes": 61440,
+      "103_sha256": "88152a6c87423ae48222efb467defe514174dd0d33188b8394c296cf008ef9d5",
+      "201_sha256": "4f61fa044c064d19dc1c62fe4522b5dfda079e2e2e225e08542e044d33adf88b",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "tz_qti_config": {
+      "software_id": 161,
+      "103_bytes": 122880,
+      "201_bytes": 122880,
+      "103_sha256": "297dd39f3cbeb01809ff9d49f9341b9007e18b5d59c6902651eec6d7afc79b79",
+      "201_sha256": "da45a0cd11373039f17eecb899cfd380483e1f06df5777fdab2dec79db48fde5",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "uefi": {
+      "software_id": 9,
+      "103_bytes": 2793472,
+      "201_bytes": 2793472,
+      "103_sha256": "a8f69bb231e94ccb0b5c5f13da32b97f186cda69dd0ecd3f2ca71a2c1acc8c93",
+      "201_sha256": "08265e1ff17566ebb3ef6a738c1fdef8ac991fa8737d5fd9e0043d0e2e3d7a24",
+      "changed": true,
+      "authorities": [
+        "OEM"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": null,
+      "qti_anti_rollback_201": null,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "uefisecapp": {
+      "software_id": 12,
+      "103_bytes": 208896,
+      "201_bytes": 208896,
+      "103_sha256": "db6a89fe6c50ed8bb9d3aabc2ea5b000b782c4d84439a4f0a75f5d5cb7e3ca89",
+      "201_sha256": "44724dfb02b7e5b53c859bb47c267ec816b78dfb8136654ca788cd8c1db59eb1",
+      "changed": true,
+      "authorities": [
+        "OEM"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": null,
+      "qti_anti_rollback_201": null,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "xbl": {
+      "software_id": 54,
+      "103_bytes": 1163264,
+      "201_bytes": 1163264,
+      "103_sha256": "f7bdf82e9fe617ab7ec30cfd042c8b242b6700bee404c4899b0ff5a666fa997b",
+      "201_sha256": "0bfcf2f0bb8c2794811f413a798b42f6c305b8640870488951744f063bd763e4",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "xbl_ac_config": {
+      "software_id": 149,
+      "103_bytes": 45056,
+      "201_bytes": 45056,
+      "103_sha256": "eb4b14438ebef91405ff8420b5bde5fe5b0672c29cb47652927197721514230c",
+      "201_sha256": "e4e37df837ea9754a00dfe43316218dd8cf2ccc92c46a629f82ed8387a9c6718",
+      "changed": true,
+      "authorities": [
+        "OEM",
+        "QTI"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": 0,
+      "qti_anti_rollback_201": 0,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "xbl_config": {
+      "software_id": 37,
+      "103_bytes": 389120,
+      "201_bytes": 389120,
+      "103_sha256": "e3676564849ad9e63ba7d5f406e7fc02b7c600be4bde4e1857e06975a3e85680",
+      "201_sha256": "ccc002ad3a20ea3a79cc97d50f659136a566ef255e7e0d220cc8dba8de3e2e60",
+      "changed": true,
+      "authorities": [
+        "OEM"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": null,
+      "qti_anti_rollback_201": null,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    },
+    "xbl_ramdump": {
+      "software_id": 66,
+      "103_bytes": 884736,
+      "201_bytes": 884736,
+      "103_sha256": "106f61e778c84ad86a49b021d821f146736f43dba647cbadf2bca06909e572bc",
+      "201_sha256": "fd3875ece1283903e180083af87f9320ca21659de3e93e6881ad8d4afaf0bc27",
+      "changed": true,
+      "authorities": [
+        "OEM"
+      ],
+      "oem_anti_rollback_103": 0,
+      "oem_anti_rollback_201": 0,
+      "qti_anti_rollback_103": null,
+      "qti_anti_rollback_201": null,
+      "oem_metadata_identical": true,
+      "qti_metadata_identical": true,
+      "all_segment_hashes_and_chains_verified": true
+    }
+  }
+}

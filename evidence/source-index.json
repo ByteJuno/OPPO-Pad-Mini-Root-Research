@@ -70,5 +70,47 @@
     "source_relative_path": "root-work/gbl/compatibility-20261012_122445/current_b/patch-normal-log.txt",
     "original_sha256": "894249b9888cd48cb0d47ed6552a0fbceb8155c1dbf5683366fd0f90ac99c627",
     "redacted": true
+  },
+  {
+    "published": "evidence/17-201/completed.json",
+    "source_relative_path": "root-work/201-preparation-20261127/upgrade-completed-20261127.json",
+    "original_sha256": "bee6243292814778057d71e2b245d62f1ee2ef195069aa6b32c48e76cecbd7bb",
+    "redacted": false
+  },
+  {
+    "published": "evidence/17-201/first-boot.json",
+    "source_relative_path": "root-work/201-preparation-20261127/boot-verification-20261127_173442/verification.json",
+    "original_sha256": "fa55bf9d8064f35c68653bbd306b9214f3fc7a036a227ab28956177fe731e16d",
+    "redacted": true
+  },
+  {
+    "published": "evidence/17-201/modules-enabled-boot.json",
+    "source_relative_path": "root-work/201-preparation-20261127/boot-verification-20261127_174029/verification.json",
+    "original_sha256": "1c6b4b4d18873d0f04b8e13f99075de002dc665e820b9d1074dae5cb1f5c4e23",
+    "redacted": true
+  },
+  {
+    "published": "evidence/17-201/prepare-plan.json",
+    "source_relative_path": "root-work/201-preparation-20261127/prepare-plan.json",
+    "original_sha256": "006d58382b8d38215ac07d1f243b89e02814e0841eb8dad6498a4dc4ee9caa1f",
+    "redacted": true
+  },
+  {
+    "published": "evidence/17-201/payload-report.json",
+    "source_relative_path": "root-work/201-preparation-20261127/201-payload-report.json",
+    "original_sha256": "158eb565aaf48750ec1bc5b06ae41196e29ffc38d16710d3940156a0b5f8ca6a",
+    "redacted": true
+  },
+  {
+    "published": "evidence/17-201/full-firmware-arb-kernel-report.json",
+    "source_relative_path": "root-work/201-preparation-20261127/full-firmware-arb-kernel-report.json",
+    "original_sha256": "863c81e0752c4917a7609e24a6f18d46495a79c4a0e0733e48f8dd90b43aef17",
+    "redacted": false
+  },
+  {
+    "published": "evidence/17-201/patch-normal-log.txt",
+    "source_relative_path": "root-work/201-preparation-20261127/candidates-offline/patch-normal.log",
+    "original_sha256": "a30da6f74ca32641afda6724edc94fc74b6a32cee8eab50053d79d53ab5cee8b",
+    "redacted": true
   }
 ]

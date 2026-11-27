@@ -1,6 +1,6 @@
 # 工具与材料索引
 
-[返回首页](../README.md) · [500 Root](500-root.md) · [500 → 103](17-103-upgrade.md) · [后续 OTA 助手](../ota-helper/README.md)
+[返回首页](../README.md) · [500 Root](500-root.md) · [500 → 103](17-103-upgrade.md) · [103 → 201](17-201-upgrade.md) · [后续 OTA 助手](../ota-helper/README.md)
 
 先在仓库根目录运行下面三条命令。所有材料保留原来的目录结构，方便按表查找：
 
@@ -58,6 +58,10 @@ python tools/verify_materials.py .
 | `guarded_17.py apply` | 写目标 init_boot、ABL 和共享 EFI / 菜单；固定历史版本、槽位和摘要 |
 | `precheck_deferred_17.py` | 读取并审查 103 本地安装与延期激活条件 |
 | `activate_deferred_17.py` | 经专用检查后调用 UpdateEngine 激活目标槽，并暂停更新 UI |
+| `guarded_201.py check / apply` | 面向 103/a → 201/b 的专用检查与事务保留工具；固定版本、槽位和摘要 |
+| `precheck_deferred_201.py` | 读取并审查 201 本地安装、47 项目标镜像与延期激活条件 |
+| `activate_deferred_201.py` | 经专用检查后调用 UpdateEngine 激活 201 目标 B 槽，并暂停更新 UI |
+| `verify_boot_201.py` | 201/b 开机后的只读验收工具（版本、槽位、内核、KSU、固件与 EFI 摘要） |
 | 新模块的 status / export / import / preview | 检查设备、导出启动备份、导入保留包或预览；不写启动分区 |
 | 新模块的 apply | 有确认短语才备份并写目标 init_boot、ABL 与 Normal EFI，随后回读 |
 

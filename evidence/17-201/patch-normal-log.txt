@@ -1,0 +1,12 @@
+Warning: Failed to patch ABL GBL
+Patch mode: normal (GBL + OPlus warning/fastboot, boot state transparent)
+Boot state anchor found at 0x252FC (W27, discovery only, not patched)
+Found source LDRB at 0x23A84: LDRB W27,[X8,#0x9A5](0 bounces)
+Global variable offset (for OPlus patches): 0x9A5
+Warning message ADRL offset: 0x76AC
+Register W8 is used for warning jump at 0x7698
+Found source LDRB at 0x7688: LDRB W8,[X26,#0x9A5](0 bounces)
+Warning jump source var: 0x9A5 Matched
+Patched CBZ at 0x7698 to use WZR, warning disabled
+Patched fastboot warning jump at 0x6B58 to always jump, fastboot always enabled
+Saved to ABL_normal-201.efi

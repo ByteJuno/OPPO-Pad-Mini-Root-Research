@@ -1,0 +1,5 @@
+Normal Boot:ABL_normal.efi
+%Android Tools:tools\ENTRIES
+$500 EFI - only with verified 500 slot:ABL_500.efi
+$17 EFI:ABL_17.efi
+$201 EFI:ABL_201.efi

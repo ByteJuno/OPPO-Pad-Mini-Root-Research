@@ -1,0 +1,46 @@
+{
+  "decision": "201_B_BOOT_AND_KSU_VERIFIED",
+  "device_read_only": true,
+  "state": {
+    "ro.product.model": "OPD2515",
+    "ro.build.display.id": "OPD2515_17.0.1.201(CN01)",
+    "ro.boot.slot_suffix": "_b",
+    "uid": "0",
+    "ksu": "ksud 3.3.1 (uapi: 5)",
+    "kernel": "6.12.69-android16-6-g5fd39602326e-ab16372235-4k",
+    "bootconfig": "androidboot.verifiedbootstate = \"orange\"\nandroidboot.vbmeta.device_state = \"unlocked\"\nandroidboot.slot_suffix = \"_b\"",
+    "lkm_live": true,
+    "current": 1,
+    "next": 1,
+    "slots": 2,
+    "merge": 0,
+    "next_bootable": true,
+    "engine": "UPDATE_STATUS_IDLE",
+    "enabled_modules": "PUIThemeCustomized\ncom.android.packageinstaller\ncosa_injector\nmagic_mount_rs\ntricky_store\nyoutube-morphe-jhc\nzygisk-detach\nzygisk_lsposed\nzygisksu",
+    "queued_modules": ""
+  },
+  "basic": {
+    "ro.product.model": "OPD2515",
+    "ro.build.display.id": "OPD2515_17.0.1.201(CN01)",
+    "ro.build.version.release": "17",
+    "ro.build.version.sdk": "37",
+    "ro.boot.slot_suffix": "_b",
+    "sys.boot_completed": "1"
+  },
+  "hashes": {
+    "init_boot_b": "952bf701d6a4cb5337cfc527155a52abbcacfba7b4ea3ca829f40e110567c032",
+    "abl_b": "0210487cbc59bdcdb03bb2ee61d9d80fffad8f2ccf35bc7d28d7d9569ad59802",
+    "boot_b": "7390c446196c308ef7953ce4c8662fcf4d95b229d341a12a7aa31133aead84f2",
+    "xbl_b_payload_prefix": "0bfcf2f0bb8c2794811f413a798b42f6c305b8640870488951744f063bd763e4",
+    "xbl_config_b_payload_prefix": "ccc002ad3a20ea3a79cc97d50f659136a566ef255e7e0d220cc8dba8de3e2e60",
+    "uefi_b_payload_prefix": "08265e1ff17566ebb3ef6a738c1fdef8ac991fa8737d5fd9e0043d0e2e3d7a24"
+  },
+  "selinux": "Enforcing",
+  "uptime": "80.91 305.96",
+  "ce_available": "true",
+  "third_party_modules_paused": false,
+  "boot_b_successful": true,
+  "boot_b_bootable": true,
+  "second_reboot_verified": true,
+  "application_data_verified_by_user": false
+}
